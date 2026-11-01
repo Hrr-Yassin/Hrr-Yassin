@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Yassine Elharran 👋
+# Hi, I'm Yassine Elharran
 
 ### Cybersecurity Engineering Student @ INPT · Security Operations · Offensive Security · AI for Security
 
