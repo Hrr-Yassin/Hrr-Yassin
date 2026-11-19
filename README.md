@@ -1,86 +1,52 @@
-<div align="center">
+![Hrr-Yassin, cybersecurity engineering student at INPT](assets/banner.svg)
 
-# Hi, I'm Yassine Elharran
+# Cybersecurity Engineering Student | INPT | Security Engineering, Offensive Security & AI
 
-### Cybersecurity Engineering Student @ INPT · Security Operations · Offensive Security · AI for Security
+I’m a third-year engineering student at the National Institute of Posts and Telecommunications (INPT) in Morocco, specializing in ICCN. I’m seeking a final-year cybersecurity internship (PFE) in Morocco or internationally.
 
-**Final-year cybersecurity internship (PFE) · Available February–July 2027 · Based in Rabat, Morocco**
+I study how to make security assessments accountable, how to verify a control at its enforcement point, and how to turn technical evidence into an engineering decision. My current research centers on authorization boundaries, human review and traceability in AI-assisted security assessment.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yassine-elharran-40a63b355/)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hryassin14@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Hrr--Yassin-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hrr-Yassin)
+## Flagship research · ARIA
 
-</div>
+[**ARIA**](https://github.com/Hrr-Yassin/ARIA) is a research prototype for AI-assisted security assessment in authorized environments. The repository contains a Python/FastAPI backend, authorization and evidence components, and a browser interface. The advanced branch adds Mission Control 2.0. Start with the [ARIA README](https://github.com/Hrr-Yassin/ARIA#aria) for branch-specific implementation and validation evidence.
 
----
+## Educational project designs
 
-## About me
+Every project below is **Design Phase — Educational Project**.
 
-I'm a third-year cybersecurity engineering student at the **Institut National des Postes et Télécommunications (INPT)** in Rabat, specializing in **Cybersecurity and Digital Trust** (ICCN).
+| Project | Engineering focus |
+| --- | --- |
+| [Enterprise SOC & Detection Engineering Lab](https://github.com/Hrr-Yassin/enterprise-soc-lab) | Design a small SOC that traces an endpoint or network event through collection, detection, analyst triage and a defensible incident decision. |
+| [Active Directory Security Lab](https://github.com/Hrr-Yassin/active-directory-security-lab) | Design a small Windows domain and use repeatable configuration evidence to compare identity exposure before and after a hardening program. |
+| [Secure DevSecOps Pipeline](https://github.com/Hrr-Yassin/secure-devsecops-pipeline) | Design a release pipeline that turns a source revision into a reviewed, scanned and signed deployment candidate with explicit failure gates. |
+| [Penetration Testing Case Studies](https://github.com/Hrr-Yassin/pentest-case-studies) | Design a manual, authorized assessment program with three lab case files and a repeatable standard for scope, evidence, severity, remediation and retesting. |
+| [Cloud Native Security Lab](https://github.com/Hrr-Yassin/cloud-native-security-lab) | Design a local Kubernetes lab where workload identity, network isolation, admission and runtime telemetry can be verified independently. |
+| [Digital Forensics & Incident Response Lab](https://github.com/Hrr-Yassin/dfir-investigation-lab) | Design a reproducible forensic workstation that preserves disk, memory and network evidence and turns corroborated observations into a defensible timeline. |
+| [Applied Cryptography Engineering Lab](https://github.com/Hrr-Yassin/applied-cryptography-lab) | Design reproducible correctness and performance experiments for modern primitives, key derivation and TLS using maintained libraries. |
+| [Cyber Risk Assessment & GRC](https://github.com/Hrr-Yassin/cyber-risk-assessment) | Design a documented risk assessment for a fictional SME, from business impact and threat scenarios to accountable treatment and continuity objectives. |
 
-I enjoy understanding how systems work, finding weaknesses, and building practical security controls. My academic work spans **SOC monitoring and threat detection**, **web and network penetration testing**, **secure application development**, and **AI-assisted security automation**.
+## Technical competency matrix
 
-I'm seeking a **six-month final-year internship starting in February 2027**, where I can contribute to real security engineering challenges while continuing to learn.
+| Area | Evidence in this portfolio |
+| --- | --- |
+| Security engineering and AI | ARIA source, authorization boundaries, review and evidence provenance |
+| Defensive operations and networking | SOC telemetry architecture, detection validation, forensic custody and incident workflow designs |
+| Security assessment and identity | Authorized case methodology, AD delegation, identity lifecycle and hardening designs |
+| Application and platform security | CI trust model, artifact identity, Kubernetes network and workload controls |
+| Applied cryptography | Library-based protocol, correctness and measurement plans |
+| Governance and resilience | Fictional maturity, risk treatment and continuity templates |
 
-## What I work on
+## Technology stack
 
-- **Detection & incident analysis:** Windows/Linux logs, SIEM/IDS, alert triage, detection rules, and MITRE ATT&CK.
-- **Offensive security:** web and network testing, reconnaissance, vulnerability assessment, and authorized security labs.
-- **Application security:** access control, secure authentication, encryption, auditing, and OWASP Top 10.
-- **Security engineering & automation:** Python, Bash, APIs, and AI-agent orchestration with human approval for high-risk actions.
+ARIA uses Python, FastAPI, JavaScript and PostgreSQL-oriented service integrations. The advanced interface uses TypeScript and Vite. Proposed study environments cover KVM/QEMU, Wazuh, Windows Server, GitHub Actions, Kubernetes, Volatility 3 and OpenSSL. Each repository explains its choices and verification plan.
 
-## Selected projects
+## Portfolio roadmap
 
-### 🛡️ SOC Lab — Detection & Incident Analysis | 2026
+1. Establish a reproducible telemetry baseline and complete the enterprise identity lab.
+2. Build the secure release pipeline and produce authorized, evidence-based assessment reports.
+3. Validate local Kubernetes isolation, forensic reproducibility and cryptographic correctness.
+4. Connect practical lessons to the fictional risk treatment and continuity exercise.
 
-**Wazuh · Suricata · Sysmon · Kali Linux · VirtualBox**
+## Contact
 
-- Built an academic SIEM/IDS environment to collect and analyze Windows and Linux event logs.
-- Created detection rules aligned with MITRE ATT&CK and tested them using controlled attack simulations, including port scans, brute-force attempts, and lateral-movement scenarios.
-- Conducted an internal audit exercise using ISO/IEC 27001 principles and prioritized remediation recommendations.
-
-### 🤖 ARIA — AI-Assisted Pentesting Platform | 2025–2026
-
-**Python · FastAPI · CrewAI · PostgreSQL · Redis · WebSocket · LiteLLM**
-
-- Coordinated a team of three building a platform with **nine specialized agents**.
-- Integrated tools such as **Nmap, Nuclei, and SQLmap**, with CVE enrichment through the NVD API.
-- Designed controls for authorized scope, command risk classification, human approval before exploitation, and decision logging.
-
-### 🔐 Secure File-Sharing Application | 2024–2025
-
-**Python · PostgreSQL · JWT · AES-256 · RBAC · Burp Suite**
-
-- Developed role-based access controls, JWT authentication, file encryption at rest, and access logging.
-- Tested the application and implemented protections against SQL injection, insecure direct object references (IDOR), and malicious file uploads.
-
-> Project descriptions are based on academic work. Source-code links can be added when the repositories are ready for public sharing.
-
-## Technical toolbox
-
-| Area | Technologies & methods |
-| :--- | :--- |
-| **SOC & detection** | Wazuh, Suricata, Sysmon, MITRE ATT&CK, log analysis |
-| **Offensive security** | Nmap, Burp Suite, Nuclei, SQLmap, Metasploit |
-| **Network analysis** | Wireshark, tcpdump, TCP/IP, DNS, VPN, VLAN, firewalls |
-| **Systems & infrastructure** | Linux, Windows Server, Docker, VirtualBox |
-| **Development** | Python, Bash, SQL, JavaScript, FastAPI, Git |
-| **AppSec & governance** | OWASP Top 10, JWT, RBAC, AES-256, ISO/IEC 27001, NIST CSF |
-
-## Education & certification
-
-- **INPT, Rabat** — Engineering degree in Cybersecurity and Digital Trust (2024–2027; expected graduation July 2027).
-- **CPGE Omar Ibn Abdelaziz, Oujda** — Preparatory classes for engineering schools (2022–2024).
-- **Certification:** ISO/IEC 27001:2022 Information Security Associate.
-
-## Let's connect
-
-I'm open to **PFE internship opportunities**, security engineering collaborations, and conversations about practical cybersecurity research.
-
-**Email:** [hryassin14@gmail.com](mailto:hryassin14@gmail.com) · **LinkedIn:** [Yassine Elharran](https://www.linkedin.com/in/yassine-elharran-40a63b355/)
-
-<div align="center">
-
-*Build securely. Test responsibly. Keep learning.*
-
-</div>
+I welcome PFE opportunities and technical conversations through my [GitHub profile](https://github.com/Hrr-Yassin).
